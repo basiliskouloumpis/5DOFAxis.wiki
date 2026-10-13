@@ -1,6 +1,7 @@
 Welcome to the 5DOFAxis wiki!
 
-<img width="823" height="617" alt="image" src="https://github.com/user-attachments/assets/549dc065-b175-4776-be1d-60ecd2475431" />
+
+<img width="800" height="600" alt="f809a61a-e742-427b-98df-21e1177b487b" src="https://github.com/user-attachments/assets/702d965a-8aad-47e8-9967-88cb87950fcf" />
 
 <html>
 <body>
